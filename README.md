@@ -34,3 +34,4 @@ Yöntemim: **kod okuyarak öğrenmek.** Hazır kodu satır satır okur, çıktı
 | Proje | Konu |
 |---|---|
 | [sql-kutuphane-yonetimi](projeler/sql-kutuphane-yonetimi) | SQL: şema tasarımı, JOIN, GROUP BY, CTE, window function, trigger, view (SQLite + Python) |
+| [gorev-takip-api](projeler/gorev-takip-api) | Backend: FastAPI REST API, SQLAlchemy ORM, PostgreSQL, JWT kimlik doğrulama, testler |
