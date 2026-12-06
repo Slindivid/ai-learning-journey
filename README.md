@@ -28,3 +28,9 @@ Yöntemim: **kod okuyarak öğrenmek.** Hazır kodu satır satır okur, çıktı
 | 45 dk | Çalıştır, tahminlerini kontrol et, `sorular.md`'yi cevapla |
 | 45 dk | Kodu değiştir ("ya şunu değiştirsem?" deneyleri) |
 | 30 dk | `notlarim.md` yaz + commit at |
+
+## 🛠️ Projeler
+
+| Proje | Konu |
+|---|---|
+| [sql-kutuphane-yonetimi](projeler/sql-kutuphane-yonetimi) | SQL: şema tasarımı, JOIN, GROUP BY, CTE, window function, trigger, view (SQLite + Python) |
